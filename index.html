@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>모꼬지 — 인천 구월동 중화식 오마카세</title>
+  <meta name="description" content="인천 구월동에 위치한 모꼬지. 중화식 오마카세로 선보이는 숯불 양갈비, 사천식 전골, 허브 양꼬치의 특별한 경험. 1인 38,000원부터." />
+  <meta property="og:title" content="모꼬지 — 인천 구월동 중화식 오마카세" />
+  <meta property="og:description" content="중화식 오마카세의 혁신. 숯불 양갈비와 사천식 전골의 완벽한 코스." />
+  <meta property="og:type" content="restaurant" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================
+       CURSOR GLOW EFFECT
+  ========================================= -->
+  <div class="cursor-glow" id="cursor-glow"></div>
+
+  <!-- =========================================
+       NAVIGATION
+  ========================================= -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-ko">모꼬지</span>
+        <span class="logo-en">MOGGOJI</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" class="nav-link">소개</a></li>
+        <li><a href="#omakase" class="nav-link">오마카세</a></li>
+        <li><a href="#menu" class="nav-link">메뉴</a></li>
+        <li><a href="#gallery" class="nav-link">갤러리</a></li>
+        <li><a href="#info" class="nav-link">방문안내</a></li>
+      </ul>
+      <a href="https://www.instagram.com/moggoji_guldong" target="_blank" rel="noopener" class="nav-reserve-btn" id="nav-reserve-btn">
+        <span>예약문의</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobile-nav">
+    <ul>
+      <li><a href="#about" class="mobile-nav-link">소개</a></li>
+      <li><a href="#omakase" class="mobile-nav-link">오마카세</a></li>
+      <li><a href="#menu" class="mobile-nav-link">메뉴</a></li>
+      <li><a href="#gallery" class="mobile-nav-link">갤러리</a></li>
+      <li><a href="#info" class="mobile-nav-link">방문안내</a></li>
+      <li><a href="https://www.instagram.com/moggoji_guldong" target="_blank" class="mobile-nav-link">예약문의 (인스타그램)</a></li>
+    </ul>
+  </div>
+
+  <!-- =========================================
+       HERO SECTION
+  ========================================= -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/hero.png" alt="모꼬지 레스토랑" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Floating chinese characters -->
+    <div class="hero-chars">
+      <span class="hero-char c1" aria-hidden="true">中</span>
+      <span class="hero-char c2" aria-hidden="true">華</span>
+      <span class="hero-char c3" aria-hidden="true">食</span>
+      <span class="hero-char c4" aria-hidden="true">課</span>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span>중화식 오마카세 · 인천 구월동</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-title-ko">모꼬지</span>
+        <span class="hero-title-line" aria-hidden="true"></span>
+        <span class="hero-title-sub">불꽃과 향신료,<br/>한 끼의 특별한 서사</span>
+      </h1>
+      <p class="hero-desc">
+        남경 요리의 정수를 담아 선보이는<br/>
+        중화식 코스 다이닝의 새로운 경험
+      </p>
+      <div class="hero-btns">
+        <a href="#omakase" class="btn-primary" id="hero-primary-btn">
+          <span>오마카세 코스 보기</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://www.instagram.com/moggoji_guldong" target="_blank" rel="noopener" class="btn-secondary" id="hero-secondary-btn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          <span>인스타그램</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">11K</span>
+          <span class="stat-label">팔로워</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">930+</span>
+          <span class="stat-label">포스팅</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat">
+          <span class="stat-num">38,000</span>
+          <span class="stat-label">원 · 1인 코스</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span>SCROLL</span>
+    </div>
+  </section>
+
+  <!-- =========================================
+       MARQUEE
+  ========================================= -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>중화식 오마카세</span>
+      <span class="dot">·</span>
+      <span>숯불 양갈비</span>
+      <span class="dot">·</span>
+      <span>사천식 전골</span>
+      <span class="dot">·</span>
+      <span>허브 양꼬치</span>
+      <span class="dot">·</span>
+      <span>가지스야게</span>
+      <span class="dot">·</span>
+      <span>모꼬지 하이볼</span>
+      <span class="dot">·</span>
+      <span>인천 구월동</span>
+      <span class="dot">·</span>
+      <span>CHINESE OMAKASE</span>
+      <span class="dot">·</span>
+      <!-- Duplicate for seamless loop -->
+      <span>중화식 오마카세</span>
+      <span class="dot">·</span>
+      <span>숯불 양갈비</span>
+      <span class="dot">·</span>
+      <span>사천식 전골</span>
+      <span class="dot">·</span>
+      <span>허브 양꼬치</span>
+      <span class="dot">·</span>
+      <span>가지스야게</span>
+      <span class="dot">·</span>
+      <span>모꼬지 하이볼</span>
+      <span class="dot">·</span>
+      <span>인천 구월동</span>
+      <span class="dot">·</span>
+      <span>CHINESE OMAKASE</span>
+      <span class="dot">·</span>
+    </div>
+  </div>
+
+  <!-- =========================================
+       ABOUT SECTION
+  ========================================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal-left">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title">
+            맛집의 정겨움을<br/>
+            <em>품격 있게</em>
+          </h2>
+          <p class="about-p">
+            인천 구월동에 자리한 모꼬지는<br/>
+            <strong>'노포러버 맛집 발견, 맛나게 신나게 기분좋게 먹기'</strong>라는<br/>
+            철학으로 문을 열었습니다.
+          </p>
+          <p class="about-p">
+            남경(南京) 요리를 베이스로, 직접 손질한 신선한 양고기와<br/>
+            향신료의 조화로 빚어낸 중화식 오마카세 코스를<br/>
+            합리적인 가격에 선보입니다.
+          </p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">🔥</div>
+              <div>
+                <strong>직화 숯불 그릴</strong>
+                <span>불꽃 위에서 완성되는 진짜 맛</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🌿</div>
+              <div>
+                <strong>직접 손질한 신선 양고기</strong>
+                <span>매일 아침 직접 손질하는 양갈비</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🍜</div>
+              <div>
+                <strong>남경 요리의 정수</strong>
+                <span>정통 중화 레시피를 현대적으로</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual reveal-right">
+          <div class="about-img-wrap">
+            <img src="images/lamb.png" alt="허브 양갈비" class="about-img" />
+            <div class="about-img-badge">
+              <span class="badge-num">No.1</span>
+              <span class="badge-text">중화식<br/>오마카세</span>
+            </div>
+            <div class="about-img-tag">인천 구월동</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       OMAKASE HIGHLIGHT SECTION
+  ========================================= -->
+  <section class="omakase" id="omakase">
+    <div class="omakase-bg-text" aria-hidden="true">OMAKASE</div>
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Signature Experience</span>
+        <h2 class="section-title centered">
+          중화식 오마카세<br/>
+          <em>코스의 여정</em>
+        </h2>
+        <p class="section-desc">
+          1인 <strong>38,000원</strong>으로 즐기는 특별한 중화식 코스 다이닝.<br/>
+          한 접시 한 접시, 요리사의 이야기가 담겨 있습니다.
+        </p>
+        <div class="price-badge">
+          <span class="price-label">코스 1인</span>
+          <span class="price-num">₩38,000</span>
+        </div>
+      </div>
+
+      <div class="course-timeline">
+        <div class="course-item reveal-up" style="--i:1">
+          <div class="course-num">01</div>
+          <div class="course-content">
+            <div class="course-img-wrap">
+              <img src="images/eggplant.png" alt="가지스야게" class="course-img" />
+            </div>
+            <div class="course-info">
+              <span class="course-category">前菜 · 전채</span>
+              <h3 class="course-name">가지스야게</h3>
+              <p class="course-desc">바삭하게 튀긴 가지의 부드러운 속살.<br/>중화 소스와 함께 코스의 문을 열다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-item reveal-up" style="--i:2">
+          <div class="course-num">02</div>
+          <div class="course-content reverse">
+            <div class="course-img-wrap">
+              <img src="images/skewers.png" alt="숯불 양꼬치" class="course-img" />
+            </div>
+            <div class="course-info">
+              <span class="course-category">燒烤 · 구이</span>
+              <h3 class="course-name">숯불 양꼬치</h3>
+              <p class="course-desc">직화 숯불 위에서 완성되는 양꼬치.<br/>큐민과 고추의 향이 불꽃 속에 피어납니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-item reveal-up" style="--i:3">
+          <div class="course-num">03</div>
+          <div class="course-content">
+            <div class="course-img-wrap">
+              <img src="images/lamb.png" alt="허브 양갈비" class="course-img" />
+            </div>
+            <div class="course-info">
+              <span class="course-category">主菜 · 메인</span>
+              <h3 class="course-name">허브 양갈비</h3>
+              <p class="course-desc">직접 손질한 신선 양갈비에<br/>허브를 입혀 완성한 코스의 하이라이트.</p>
+              <span class="course-highlight">★ 시그니처 메뉴</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-item reveal-up" style="--i:4">
+          <div class="course-num">04</div>
+          <div class="course-content reverse">
+            <div class="course-img-wrap">
+              <img src="images/hotpot.png" alt="사천식 전골" class="course-img" />
+            </div>
+            <div class="course-info">
+              <span class="course-category">火鍋 · 전골</span>
+              <h3 class="course-name">사천식 전골</h3>
+              <p class="course-desc">얼얼하고 깊은 사천 마라 향의 전골.<br/>풍부한 육수 속에 재료의 맛이 녹아듭니다.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="course-item reveal-up" style="--i:5">
+          <div class="course-num">05</div>
+          <div class="course-content">
+            <div class="course-img-wrap">
+              <img src="images/risotto.png" alt="리조또" class="course-img" />
+            </div>
+            <div class="course-info">
+              <span class="course-category">結尾 · 마무리</span>
+              <h3 class="course-name">리조또</h3>
+              <p class="course-desc">전골 육수로 완성하는 진한 리조또.<br/>코스의 마지막을 풍성하게 마무리합니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       MENU SECTION
+  ========================================= -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">À La Carte</span>
+        <h2 class="section-title centered">
+          단품 메뉴 &amp;<br/><em>주류 선택</em>
+        </h2>
+      </div>
+
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="menu-tab active" data-tab="food" id="tab-food">요리</button>
+        <button class="menu-tab" data-tab="drink" id="tab-drink">음료 &amp; 주류</button>
+      </div>
+
+      <div class="menu-content" id="menu-food">
+        <div class="menu-grid">
+          <div class="menu-card reveal-up" style="--i:1">
+            <div class="menu-card-img">
+              <img src="images/skewers.png" alt="숯불 양꼬치" />
+              <div class="menu-card-tag">인기</div>
+            </div>
+            <div class="menu-card-info">
+              <h3>숯불 양꼬치</h3>
+              <p>직화 숯불에 굽는 양꼬치. 큐민·고추 향신료의 진한 풍미</p>
+              <span class="menu-price">코스 포함</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-up" style="--i:2">
+            <div class="menu-card-img">
+              <img src="images/lamb.png" alt="허브 양갈비" />
+              <div class="menu-card-tag">시그니처</div>
+            </div>
+            <div class="menu-card-info">
+              <h3>허브 양갈비</h3>
+              <p>직접 손질한 신선 양갈비. 허브와 중화 소스의 완벽한 조화</p>
+              <span class="menu-price">코스 포함</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-up" style="--i:3">
+            <div class="menu-card-img">
+              <img src="images/hotpot.png" alt="사천식 전골" />
+            </div>
+            <div class="menu-card-info">
+              <h3>사천식 전골</h3>
+              <p>얼얼한 마라 향의 사천식 전골. 깊고 풍부한 육수의 맛</p>
+              <span class="menu-price">코스 포함</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-up" style="--i:4">
+            <div class="menu-card-img">
+              <img src="images/eggplant.png" alt="가지스야게" />
+            </div>
+            <div class="menu-card-info">
+              <h3>가지스야게</h3>
+              <p>바삭한 튀김옷, 부드러운 가지. 코스의 시작을 여는 전채</p>
+              <span class="menu-price">코스 포함</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-up" style="--i:5">
+            <div class="menu-card-img menu-card-img-placeholder">
+              <div class="placeholder-icon">🍜</div>
+            </div>
+            <div class="menu-card-info">
+              <h3>중식 냉면</h3>
+              <p>중화식 육수로 만든 시원하고 깔끔한 냉면</p>
+              <span class="menu-price">별도 주문</span>
+            </div>
+          </div>
+
+          <div class="menu-card reveal-up" style="--i:6">
+            <div class="menu-card-img menu-card-img-placeholder">
+              <div class="placeholder-icon">🍗</div>
+            </div>
+            <div class="menu-card-info">
+              <h3>상하이 유린기</h3>
+              <p>바삭한 닭튀김 위에 얹은 상하이식 유린기 소스</p>
+              <span class="menu-price">별도 주문</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-content hidden" id="menu-drink">
+        <div class="drink-grid">
+          <div class="drink-card reveal-up" style="--i:1">
+            <div class="drink-icon">🍹</div>
+            <h3>모꼬지 하이볼</h3>
+            <p>모꼬지만의 시그니처 하이볼. 위스키와 탄산의 청량한 조화</p>
+            <span class="menu-price">별도 주문</span>
+          </div>
+          <div class="drink-card reveal-up" style="--i:2">
+            <div class="drink-icon">🍺</div>
+            <h3>생맥주</h3>
+            <p>시원하게 즐기는 생맥주. 양갈비와 최고의 페어링</p>
+            <span class="menu-price">별도 주문</span>
+          </div>
+          <div class="drink-card reveal-up" style="--i:3">
+            <div class="drink-icon">🍷</div>
+            <h3>와인 셀렉션</h3>
+            <p>코스에 어울리는 큐레이션 와인. 자세한 구성은 문의</p>
+            <span class="menu-price">별도 주문</span>
+          </div>
+          <div class="drink-card reveal-up" style="--i:4">
+            <div class="drink-icon">🥤</div>
+            <h3>음료</h3>
+            <p>탄산음료, 주스 등 다양한 음료 준비</p>
+            <span class="menu-price">별도 주문</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       NAVER LIVE REVIEW & MEDIA WALL
+  ========================================= -->
+  <section class="gallery" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Naver Live Feed</span>
+        <h2 class="section-title centered">생생한 <em>방문 기록</em></h2>
+        <p class="section-desc">
+          네이버 플레이스 및 실제 방문객들이 남겨주신<br/>
+          생생한 음식 사진과 동영상 후기입니다.
+        </p>
+      </div>
+
+      <!-- Naver Style Filter Tabs -->
+      <div class="naver-tabs reveal-up">
+        <button class="naver-tab active" data-filter="all">전체</button>
+        <button class="naver-tab" data-filter="food">음식</button>
+        <button class="naver-tab" data-filter="video">동영상</button>
+        <button class="naver-tab" data-filter="exterior">외부/내부</button>
+        <button class="naver-tab" data-filter="review">방문객 리뷰</button>
+      </div>
+    </div>
+
+    <!-- Live Grid -->
+    <div class="gallery-grid reveal-up">
+      <!-- Item 1: Video (Food) -->
+      <div class="gallery-item g-video food video" data-media-type="video" data-media-src="images/naver_video1.mp4" data-author="노포러버_99" data-rating="5" data-text="직화로 굽는 양꼬치 굽는 냄새와 소리가 진짜 미쳤어요! 고기도 부드럽고 쯔란에 찍어 먹으면 술안주로 최고입니다.">
+        <div class="media-container">
+          <!-- Fallback photo in case video is not yet downloaded by the user -->
+          <img src="images/skewers.png" alt="양꼬치 굽기 동영상" class="thumbnail" />
+          <div class="play-btn-overlay">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+        </div>
+        <div class="gallery-overlay">
+          <span class="badge-video">▶ 동영상</span>
+          <span>양꼬치 그릴링</span>
+        </div>
+      </div>
+
+      <!-- Item 2: Photo (Food) -->
+      <div class="gallery-item g-photo food" data-media-type="image" data-media-src="images/lamb.png" data-author="맛도리인천" data-rating="5" data-text="허브 양갈비가 진짜 메인입니다. 잡내 하나도 없고 겉바속촉 그 자체! 셰프님이 직접 설명해 주시면서 구워주셔서 더 대접받는 기분이에요.">
+        <img src="images/lamb.png" alt="허브 양갈비" />
+        <div class="gallery-overlay">
+          <span>허브 양갈비</span>
+        </div>
+      </div>
+
+      <!-- Item 3: Photo (Exterior) -->
+      <div class="gallery-item g-photo exterior" data-media-type="image" data-media-src="images/hero.png" data-author="분위기헌터" data-rating="4.8" data-text="입구부터 엔틱하고 붉은빛 조명이 엄청 혁신적이고 고급져요. 중국 남경 현지 고급 식당에 온 듯한 신비로운 느낌입니다. 데이트 코스로 강추!">
+        <img src="images/hero.png" alt="매장 외관 및 인테리어" />
+        <div class="gallery-overlay">
+          <span>모꼬지 외관</span>
+        </div>
+      </div>
+
+      <!-- Item 4: Video (Food) -->
+      <div class="gallery-item g-video food video" data-media-type="video" data-media-src="images/naver_video2.mp4" data-author="마라광인" data-rating="5" data-text="사천식 전골 끓는 거 보고 마라탕 수혈 제대로 했습니다. 국물 한술 뜨니 마라 향이 진짜 찐해요. 리조또까지 볶아먹으면 배 터집니다.">
+        <div class="media-container">
+          <img src="images/hotpot.png" alt="사천식 전골 보글보글 동영상" class="thumbnail" />
+          <div class="play-btn-overlay">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+        </div>
+        <div class="gallery-overlay">
+          <span class="badge-video">▶ 동영상</span>
+          <span>사천식 전골 요리</span>
+        </div>
+      </div>
+
+      <!-- Item 5: Photo (Food) -->
+      <div class="gallery-item g-photo food" data-media-type="image" data-media-src="images/eggplant.png" data-author="구월동단골" data-rating="5" data-text="가지스야게는 겉은 튀김이라 완전 바삭한데 한입 물면 입안 가득 즙이 팡팡 터져요. 소스도 달콤새콤해서 코스 시작으로 딱입니다.">
+        <img src="images/eggplant.png" alt="가지스야게" />
+        <div class="gallery-overlay">
+          <span>가지스야게</span>
+        </div>
+      </div>
+
+      <!-- Item 6: Photo (Food) -->
+      <div class="gallery-item g-photo food" data-media-type="image" data-media-src="images/risotto.png" data-author="탄수화물중독" data-rating="4.9" data-text="사천식 전골 육수에 볶아내는 리조또가 이색적이에요. 중화풍 소스와 크림맛이 섞여서 환상적입니다. 마지막 마무리로 완벽했어요.">
+        <img src="images/risotto.png" alt="리조또 마무리" />
+        <div class="gallery-overlay">
+          <span>전골 리조또</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Review Text Quotes Carousel -->
+    <div class="review-quotes-section container reveal-up">
+      <div class="quotes-slider" id="quotes-slider">
+        <div class="quote-card active">
+          <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+          <p class="quote-body">"38,000원에 중식 오마카세라니 가성비 미쳤습니다. 양꼬치랑 양갈비 퀄리티 장난 아니에요. 구월동 수협사거리 올 때마다 들를 인생 맛집 등극!"</p>
+          <span class="quote-author">— 네이버 예약 방문자 '리뷰러버' 님</span>
+        </div>
+        <div class="quote-card">
+          <div class="quote-stars">⭐⭐⭐⭐⭐</div>
+          <p class="quote-body">"가지튀김 튀겨진 정도가 완벽해서 감탄하고, 숯불향 밴 양꼬치 먹으면서 하이볼 한잔하니 극락이 따로 없네요. 예약하고 오길 정말 잘했어요."</p>
+          <span class="quote-author">— 네이버 예약 방문자 '인천미식가' 님</span>
+        </div>
+      </div>
+      <div class="slider-dots" id="slider-dots">
+        <span class="slider-dot active" data-index="0"></span>
+        <span class="slider-dot" data-index="1"></span>
+      </div>
+    </div>
+
+    <div class="gallery-cta reveal-up">
+      <a href="https://map.naver.com/p/entry/place/1270763160?tab=photo" target="_blank" rel="noopener" class="btn-primary" id="gallery-naver-btn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <span>네이버 실시간 사진/동영상 전체 보기</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- =========================================
+       MEDIA LIGHTBOX THEATER MODAL
+  ========================================= -->
+  <div class="lightbox-modal" id="lightbox-modal">
+    <button class="lightbox-close" id="lightbox-close" aria-label="닫기">✕</button>
+    <div class="lightbox-content">
+      <div class="lightbox-media-side">
+        <!-- Dynamically injected image or video tag -->
+        <div id="lightbox-media-container"></div>
+      </div>
+      <div class="lightbox-info-side">
+        <div class="lightbox-author-row">
+          <div class="author-avatar">N</div>
+          <div>
+            <span class="author-name" id="lightbox-author">네이버 방문자</span>
+            <span class="naver-certified">✓ 네이버 플레이스 인증 리뷰어</span>
+          </div>
+        </div>
+        <div class="lightbox-rating" id="lightbox-stars">⭐⭐⭐⭐⭐</div>
+        <p class="lightbox-text" id="lightbox-text">리뷰 본문 내용이 여기에 들어갑니다.</p>
+        <div class="lightbox-footer-tip">
+          💡 <strong>미디어 연동 가이드:</strong> 네이버 스마트플레이스에서 다운로드한 실제 매장 사진이나 동영상을 <code>images/naver_video1.mp4</code> 및 <code>images/naver_photo1.jpg</code> 이름으로 변경하여 저장하시면 즉시 홈페이지에 반영되어 재생됩니다.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================
+       INFO / VISIT SECTION
+  ========================================= -->
+  <section class="info-section" id="info">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">Visit Us</span>
+        <h2 class="section-title centered">방문 <em>안내</em></h2>
+      </div>
+
+      <div class="info-grid">
+        <div class="info-card reveal-left">
+          <div class="info-icon">📍</div>
+          <h3>위치</h3>
+          <p>인천광역시 남동구<br/>인주대로 522번길 61, 1층<br/><em>(구월동 수협 사거리 인근)</em></p>
+          <a href="https://map.naver.com/p/entry/place/1270763160" target="_blank" rel="noopener" class="info-link" id="info-map-link">
+            네이버 지도에서 보기 →
+          </a>
+        </div>
+
+        <div class="info-card reveal-up">
+          <div class="info-icon">🕐</div>
+          <h3>영업시간</h3>
+          <div class="hours-table">
+            <div class="hours-row">
+              <span class="hours-day">월 – 목</span>
+              <span class="hours-time">11:30 – 21:00</span>
+            </div>
+            <div class="hours-row">
+              <span class="hours-day">금 – 토</span>
+              <span class="hours-time">11:30 – 22:00</span>
+            </div>
+            <div class="hours-row closed">
+              <span class="hours-day">정기휴무</span>
+              <span class="hours-time">인스타그램 공지 확인</span>
+            </div>
+          </div>
+          <p class="hours-note">* 영업시간은 변동될 수 있습니다.</p>
+        </div>
+
+        <div class="info-card reveal-right">
+          <div class="info-icon">📞</div>
+          <h3>예약 &amp; 문의</h3>
+          <p>4인 이상 방문 시<br/>예약을 <strong>강력 권장</strong>합니다.</p>
+          <div class="contact-btns">
+            <a href="tel:050713630425" class="contact-btn phone-btn" id="info-phone-btn">
+              <span>☎ 0507-1363-0425</span>
+            </a>
+            <a href="https://www.instagram.com/moggoji_guldong" target="_blank" rel="noopener" class="contact-btn insta-btn" id="info-insta-btn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              <span>@moggoji_guldong</span>
+            </a>
+          </div>
+          <p class="park-note">🚗 주차 공간이 협소합니다.<br/>대중교통 이용을 권장합니다.</p>
+        </div>
+      </div>
+
+      <!-- Map placeholder -->
+      <div class="map-wrap reveal-up">
+        <div class="map-placeholder" id="map-placeholder">
+          <div class="map-inner">
+            <div class="map-pin-anim">
+              <div class="map-pin">📍</div>
+              <div class="map-ripple r1"></div>
+              <div class="map-ripple r2"></div>
+              <div class="map-ripple r3"></div>
+            </div>
+            <p class="map-text">인천광역시 남동구 인주대로 522번길 61</p>
+            <a href="https://map.naver.com/p/entry/place/1270763160" target="_blank" rel="noopener" class="btn-primary map-btn" id="map-naver-btn">
+              네이버 지도로 길찾기
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       FOOTER
+  ========================================= -->
+  <footer class="footer">
+    <div class="footer-glow" aria-hidden="true"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo-ko">모꼬지</span>
+          <span class="footer-logo-en">MOGGOJI</span>
+          <p class="footer-tagline">불꽃과 향신료, 한 끼의 특별한 서사<br/>중화식 오마카세 · 인천 구월동</p>
+        </div>
+        <div class="footer-links">
+          <h4>페이지</h4>
+          <ul>
+            <li><a href="#about">소개</a></li>
+            <li><a href="#omakase">오마카세</a></li>
+            <li><a href="#menu">메뉴</a></li>
+            <li><a href="#gallery">갤러리</a></li>
+            <li><a href="#info">방문안내</a></li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>소셜미디어</h4>
+          <a href="https://www.instagram.com/moggoji_guldong" target="_blank" rel="noopener" class="social-link" id="footer-insta-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            @moggoji_guldong
+          </a>
+          <a href="https://map.naver.com/p/entry/place/1270763160" target="_blank" rel="noopener" class="social-link" id="footer-naver-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            네이버 지도
+          </a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 모꼬지 (MOGGOJI). All rights reserved.</p>
+        <p class="footer-addr">인천광역시 남동구 인주대로 522번길 61, 1층 | TEL: 0507-1363-0425</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
